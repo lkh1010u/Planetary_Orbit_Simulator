@@ -8,7 +8,6 @@ st.set_page_config(
     layout="wide",
 )
 
-# 어두운 우주 배경 CSS
 st.markdown(
     """
     <style>
@@ -27,7 +26,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# 태양 및 태양계 행성 데이터
 CELESTIAL_DATA = {
     "태양 (Sun)": {
         "color": "#ffbb33",
@@ -147,15 +145,9 @@ CELESTIAL_DATA = {
     },
 }
 
-# 사이드바 설정
 with st.sidebar:
     st.header("⚙️ 시뮬레이터 설정")
     selected_name = st.selectbox("중심 천체 선택", list(CELESTIAL_DATA.keys()), index=0)
 
     st.divider()
-    show_orbit = st.checkbox("기준 원궤도 표시", value=True)
-    show_trail = st.checkbox("실제 이동 궤적(잔상) 표시", value=True)
-
-    st.divider()
-    st.caption(
-        "💡 **사용
+    show_orbit = st.checkbox("기준
