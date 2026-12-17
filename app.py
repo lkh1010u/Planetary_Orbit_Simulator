@@ -1,10 +1,3 @@
-GitHub `app.py`에 그대로 복사해서 붙여넣으면 바로 실행되는 최종 전체 코드입니다.
-
-이번에는 복사·붙여넣기 중에 줄이나 따옴표가 잘리는 문제를 완전히 피하도록, **긴 HTML 문자열을 안전하게 분리하고 전체 코드를 짧고 깔끔하게** 정리했습니다.
-
-오른쪽 위 **복사 버튼**을 눌러 전체를 복사한 뒤, 메모장에 붙여넣어 `app.py`로 저장해 파일로 업로드하시면 가장 확실합니다!
-
-```python
 import json
 import streamlit as st
 import streamlit.components.v1 as components
